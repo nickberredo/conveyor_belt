@@ -25,6 +25,10 @@ void setup() {
   pinMode(triggerSensor, OUTPUT);
   pinMode(readSensor, INPUT);
   pinMode(botao, INPUT);
+  pinMode(ledNulo, OUTPUT);
+  pinMode(ledAmarelo, OUTPUT);
+  pinMode(ledVerde, OUTPUT);
+  pinMode(ledVermelho, OUTPUT);
   pinMode(motorDianteiro, OUTPUT);  pinMode(motorTraseiro, OUTPUT);
   digitalWrite(motorDianteiro, LOW);  digitalWrite(motorTraseiro, LOW);
 }
