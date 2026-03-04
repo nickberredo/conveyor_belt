@@ -26,7 +26,7 @@ void setup() {
   pinMode(readSensor, INPUT);
   pinMode(botao, INPUT);
   pinMode(motorDianteiro, OUTPUT);  pinMode(motorTraseiro, OUTPUT);
-  digitalWrite(motorDianteiro, LOW);  pinMode(motorTraseiro, LOW);
+  digitalWrite(motorDianteiro, LOW);  digitalWrite(motorTraseiro, LOW);
 }
 
 void loop() {
